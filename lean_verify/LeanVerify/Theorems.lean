@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms rocktx_reentrancy_blocked
+#print axioms rocktx_underpaid_rejected
+#print axioms rocktx_zero_owner_rejected
+#print axioms rocktx_mint_preserves_cap
+#print axioms rocktx_mint_conserves_supply_diff
+end LeanVerify
